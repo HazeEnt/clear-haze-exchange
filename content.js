@@ -187,7 +187,7 @@ window.SITE = {
   /* ---------- Partners & friends (footer strip) ------------------------- */
   partners: [
     { name: "Haze Enterprises",          href: "https://www.hazeenterprises.com/" },
-    { name: "EA Energy",                 href: "https://eaenergy.us/" },
+    { name: "EA Energy Solutions",                 href: "https://eaenergy.us/" },
     { name: "Global Network for Zero",   href: "https://www.globalnetworkforzero.com/" }
   ],
 
