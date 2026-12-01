@@ -63,9 +63,22 @@ this from the `Clear Haze Exchange Intro` folder and open http://localhost:5173:
 npx http-server website -p 5173
 ```
 
-## Putting it live at clear-haze.exchange
+## Publishing changes (GitHub Pages)
 
-The site is plain static files, so any static host works. Upload the whole `website`
-folder (Netlify Drop, Cloudflare Pages, GitHub Pages or your current host), then point
-the `clear-haze.exchange` domain's DNS at that host instead of Gamma. After that, updating
-is: edit `content.js` → upload/redeploy.
+The live site at **clear-haze.exchange** is served by GitHub Pages from the repository
+**https://github.com/HazeEnt/clear-haze-exchange**. Any change saved there goes live
+in about a minute.
+
+**Easiest way, in your browser:**
+1. Open https://github.com/HazeEnt/clear-haze-exchange/blob/main/content.js
+2. Click the pencil icon (Edit), make your change.
+3. Click **Commit changes…** → **Commit changes**. Done.
+
+**Adding a photo:** open the `assets/img` folder on GitHub → **Add file → Upload files**,
+then refer to it in `content.js` as `assets/img/your-file.jpg`.
+
+**Or ask Claude** to make the change and publish it — it pushes the update for you.
+
+Domain setup (GoDaddy DNS, for reference): four A records for `@` →
+185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153, and a CNAME
+`www` → `hazeent.github.io`. Don't remove the `CNAME` file in this repository.
