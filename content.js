@@ -57,7 +57,7 @@ window.SITE = {
     text:     "Four conversations. One question that keeps coming back. Watch the Season 3 trailer, then subscribe so you don't miss the premiere.",
     // When the trailer is on YouTube, paste its video ID here (the part after "watch?v=").
     // Leave "" to show the thumbnail and send visitors to the YouTube channel.
-    youtubeId: "",
+    youtubeId: "fylvNRj0tVI",
     poster:    "assets/img/season3-trailer.jpg"
   },
 
@@ -80,6 +80,7 @@ window.SITE = {
     kicker:   "Listen & watch",
     headline: "Latest from the *exchange*",
     videos: [
+      { youtubeId: "fylvNRj0tVI", title: "How Accurate Data Transforms Environmental Choices",                                         label: "Season 3 · Trailer" },
       { youtubeId: "GD-gjotXYhM", title: "Season 2 Trailer | The Hidden Systems Shaping Sustainability, Infrastructure & ROI", label: "Season 2" },
       { youtubeId: "9gLW1jYSqB4", title: "Why Sustainability Strategies Fail | Season 2 Trailer",                            label: "Season 2" },
       { youtubeId: "-fsUBnPJWeE", title: "Clear Haze Exchange Podcast",                                                      label: "About the show" }
