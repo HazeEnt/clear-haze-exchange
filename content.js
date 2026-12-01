@@ -32,6 +32,7 @@ window.SITE = {
     stats: [
       { value: "3",   label: "Seasons" },
       { value: "40+", label: "Expert guests" },
+      { value: "50+", label: "Countries reached to date" },
       { value: "15+", label: "Years in energy & sustainability" }
     ]
   },
