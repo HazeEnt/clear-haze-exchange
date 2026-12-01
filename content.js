@@ -80,7 +80,7 @@ window.SITE = {
     kicker:   "Listen & watch",
     headline: "Latest from the *exchange*",
     videos: [
-      { youtubeId: "fylvNRj0tVI", title: "How Accurate Data Transforms Environmental Choices",                                         label: "Season 3 · Trailer" },
+      { youtubeId: "fylvNRj0tVI", title: "Season 3 Trailer",                                                                          label: "Season 3" },
       { youtubeId: "GD-gjotXYhM", title: "Season 2 Trailer | The Hidden Systems Shaping Sustainability, Infrastructure & ROI", label: "Season 2" },
       { youtubeId: "9gLW1jYSqB4", title: "Why Sustainability Strategies Fail | Season 2 Trailer",                            label: "Season 2" },
       { youtubeId: "-fsUBnPJWeE", title: "Clear Haze Exchange Podcast",                                                      label: "About the show" }
