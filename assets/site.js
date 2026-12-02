@@ -171,7 +171,10 @@
   var gc = S.guestCall || {};
   set("be-a-guest",
     '<div class="wrap"><div class="cta-band__box reg reveal">' + kicker(gc.kicker) + '<h2 class="title">' + rich(gc.headline) + '</h2><p class="lead">' + rich(gc.text) + "</p>" +
-    (gc.button ? '<a class="btn btn--pill" href="' + esc(href(gc.button.href)) + '"' + ext(gc.button.href) + '><i class="dot"></i>' + esc(gc.button.label) + "</a>" : "") +
+    '<div class="cta-band__actions">' +
+      (gc.button ? '<a class="btn btn--pill" href="' + esc(href(gc.button.href)) + '"' + ext(gc.button.href) + '><i class="dot"></i>' + esc(gc.button.label) + "</a>" : "") +
+      (gc.secondaryButton ? '<a class="btn btn--ghost" href="' + esc(href(gc.secondaryButton.href)) + '"' + ext(gc.secondaryButton.href) + ">" + esc(gc.secondaryButton.label) + "</a>" : "") +
+    "</div>" + (gc.note ? '<p class="cta-band__note">' + rich(gc.note) + "</p>" : "") +
     "</div></div>");
 
   /* ---------- footer ---------- */
@@ -180,7 +183,7 @@
   set("footer",
     '<div class="wrap"><div class="footer__grid">' +
       '<div class="footer__brand"><img src="assets/img/logo.webp" alt="Clear Haze Exchange" /><p>' + rich(ft.tagline) + "</p></div>" +
-      "<div><h4>Listen &amp; follow</h4><ul>" + li("Podcast (all platforms)", L.listen) + li("YouTube", L.youtube) + li("LinkedIn", L.linkedin) + li("Be a guest", L.guestForm) + "</ul></div>" +
+      "<div><h4>Listen &amp; follow</h4><ul>" + li("Podcast (all platforms)", L.listen) + li("YouTube", L.youtube) + li("LinkedIn", L.linkedin) + li("Be a guest", L.guestForm) + li("Guest onboarding", L.guestOnboarding) + "</ul></div>" +
       "<div><h4>Partners</h4><ul>" + (S.partners || []).map(function (p) { return li(p.name, p.href); }).join("") + "</ul></div>" +
     '</div><div class="footer__base"><span>' + esc(ft.copyright) + '</span><a href="#top">Back to top ↑</a></div></div>');
 

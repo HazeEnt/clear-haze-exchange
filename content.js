@@ -17,6 +17,7 @@ window.SITE = {
     youtube:    "https://www.youtube.com/@CHEPodcast-10",
     linkedin:   "https://www.linkedin.com/in/marcus-hazelwood-cem-leed-ap-bdc-34862755/",
     guestForm:  "https://forms.gle/Uhw7RqNydYxhN7WF9",
+    guestOnboarding: "https://try.podcastbud.com/onboard/clear-haze-exchange-bbc87e?k=OuJr5hc6AI0PmX0Kgn7ey5JpWA-9C5z_oX6uvxmufi8",
     company:    "https://www.hazeenterprises.com/"
   },
 
@@ -183,14 +184,18 @@ window.SITE = {
     kicker:   "Join the conversation",
     headline: "Have expertise worth *exchanging?*",
     text:     "If you work in sustainable energy, green building, energy efficiency, climate solutions or decarbonization, we'd like to hear from you. Share what you know and help organizations around the world make better decisions.",
-    button:   { label: "Apply to be a guest", href: "LINK:guestForm" }
+    button:   { label: "Apply to be a guest", href: "LINK:guestForm" },
+    // For guests who are already booked: the PodcastBud onboarding form.
+    secondaryButton: { label: "Booked guest? Complete your onboarding", href: "LINK:guestOnboarding" },
+    note:     "Already scheduled to record? Share your bio, headshot and details through our onboarding form, powered by PodcastBud."
   },
 
   /* ---------- Partners & friends (footer strip) ------------------------- */
   partners: [
     { name: "Haze Enterprises",          href: "https://www.hazeenterprises.com/" },
     { name: "EA Energy Solutions",                 href: "https://eaenergy.us/" },
-    { name: "Global Network for Zero",   href: "https://www.globalnetworkforzero.com/" }
+    { name: "Global Network for Zero",   href: "https://www.globalnetworkforzero.com/" },
+    { name: "PodcastBud",                href: "https://podcastbud.com/" }
   ],
 
   /* ---------- Footer ---------------------------------------------------- */

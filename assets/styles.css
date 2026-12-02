@@ -236,7 +236,8 @@ em.hl, .hl { color: var(--sky); font-style: normal; }
 .cta-band { text-align: center; overflow: hidden; }
 .cta-band .title { margin-inline: auto; max-width: 22ch; }
 .cta-band .lead { margin-inline: auto; }
-.cta-band .btn { margin-top: 36px; }
+.cta-band__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 36px; }
+.cta-band__note { margin: 22px auto 0; max-width: 52ch; font-size: 14.5px; color: var(--muted); }
 .cta-band__box { padding: 72px 32px; border: 1px solid var(--line-strong); border-radius: 6px; background: rgba(4,9,15,.35); }
 
 /* footer */
